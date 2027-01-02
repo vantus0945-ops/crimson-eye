@@ -11,7 +11,7 @@ A realistic eye drawn with text characters. It follows your cursor or your face,
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/vantus0945-ops/crimson-eye.git
+git clone https://github.com/dolonelinesss/crimson-eye.git
 cd crimson-eye
 pip install -r requirements.txt
 python eye.py
@@ -62,7 +62,7 @@ MIT License.
 Нужен Python 3.10 или новее.
 
 ```bash
-git clone https://github.com/vantus0945-ops/crimson-eye.git
+git clone https://github.com/dolonelinesss/crimson-eye.git
 cd crimson-eye
 pip install -r requirements.txt
 python eye.py
