@@ -49,7 +49,6 @@ It is written for macOS and Windows and was tested on macOS. On Linux the eye sh
 
 - The look is inspired by a video of an ASCII eye. The code is written from scratch.
 - Face detection: [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) by Shiqi Yu, MIT License, see `models/LICENSE`.
-- Made with the help of Claude.
 
 MIT License.
 
